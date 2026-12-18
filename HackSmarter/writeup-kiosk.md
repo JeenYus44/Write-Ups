@@ -28,10 +28,10 @@ Finally, the per-minute scheduled task `\DarkhavenHealthCheck` (running as **Adm
 
 | # | Value | Location | Context |
 |---|---|---|---|
-| 1 | `DH{vd1_unc_p4th_3sc4p3}` | `C:\VDIData\flag1.txt` | `vdiuser` |
-| 2 | `DH{unatt3nd_xml_cr3ds}` | `C:\Users\svcuser\Desktop\flag2.txt` | `svcuser` (creds from `Unattend.xml`) |
-| 3 | `DH{unqu0t3d_s3rv1c3_pwn3d}` | `C:\Users\dh_admin\Desktop\flag3.txt` | `dh_admin` (unquoted service path) |
-| 4 | `DH{dll_h1j4ck_4dm1n_0wn3d}` | `C:\Users\Administrator\Desktop\flag4.txt` | `Administrator` (DLL hijacking) |
+| 1 | `DH{**************}` | `C:\VDIData\flag1.txt` | `vdiuser` |
+| 2 | `DH{**************}` | `C:\Users\svcuser\Desktop\flag2.txt` | `svcuser` (creds from `Unattend.xml`) |
+| 3 | `DH{**************}` | `C:\Users\dh_admin\Desktop\flag3.txt` | `dh_admin` (unquoted service path) |
+| 4 | `DH{**************}` | `C:\Users\Administrator\Desktop\flag4.txt` | `Administrator` (DLL hijacking) |
 
 ### Attack path
 
@@ -178,7 +178,7 @@ ec2amaz-0536lum\vdiuser
 
 ```
 C:\Windows\System32> type C:\VDIData\flag1.txt
-DH{vd1_unc_p4th_3sc4p3}
+DH{**************}
 ```
 
 `C:\VDIData` also holds `IT_Policy_v2.txt`, `Network_Map.txt` and `Q3_Report.txt` (72 bytes each — decoys).
@@ -240,7 +240,7 @@ ec2amaz-0536lum\svcuser
 
 ```
 C:\Windows\System32> type C:\Users\svcuser\Desktop\flag2.txt
-DH{unatt3nd_xml_cr3ds}
+DH{**************}
 ```
 
 ### 4.4 Additional credential exposure
@@ -342,7 +342,7 @@ ec2amaz-0536lum\dh_admin
 
 ```
 C:\Windows\system32> type C:\Users\dh_admin\Desktop\flag3.txt
-DH{unqu0t3d_s3rv1c3_pwn3d}
+DH{**************}
 ```
 
 ---
@@ -444,10 +444,10 @@ Mandatory Label\High Mandatory Level                          ... S-1-16-12288 .
 
 ```
 C:\Windows\system32> type C:\Users\Administrator\Desktop\flag4.txt
-DH{dll_h1j4ck_4dm1n_0wn3d}
+DH{**************}
 
 C:\Windows\system32> type C:\Users\Public\flag4.txt
-DH{dll_h1j4ck_4dm1n_0wn3d}
+DH{**************}
 ```
 
 ### 6.4 Backup Administrator account
