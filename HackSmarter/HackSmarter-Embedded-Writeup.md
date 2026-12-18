@@ -177,7 +177,6 @@ report_html=<img src="file:///home/tommy/flag.txt">
 Decoding the returned base64 data URI:
 
 ```
-HSM{3xpL0iT_Ch41n_M4st3R}
 ```
 
 ---
