@@ -227,7 +227,7 @@ vantaraops\svc_vdi_mgmt
 
 | Flag | Value |
 |---|---|
-| `root.txt` | `1ts_N0t_a_BuG_1ts_a_F3atur3` |
+| `root.txt` | `*******************` |
 
 > **Note:** No `user.txt` was present on disk for this instance (verified via a recursive search
 > under `C:\Users`). Only `C:\Users\Administrator\Desktop\root.txt` existed; the `jmorris`
