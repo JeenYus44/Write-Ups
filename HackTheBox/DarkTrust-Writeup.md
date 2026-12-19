@@ -1,4 +1,4 @@
-# DarkTrust-Writeup
+# DarkTrust-Writeup (Retired)
 
 **Target:** 10.129.233.95 (DARKTRUST)\
 **OS:** Windows Server 2025 Datacenter (build 10.0.26100)\
