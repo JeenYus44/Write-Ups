@@ -9,7 +9,7 @@
 | Starting principal | `arn:aws:iam::706243847870:user/cg-pentest-lab` |
 | Final principal | `arn:aws:sts::706243847870:assumed-role/cg-LambdaAdminExecutionRole-lab/cg-mapper-privesc-lab` |
 | Objective | Escalate from the provided IAM user to administrator and retrieve the lab flag |
-| Result | **Flag retrieved: `HSM{44c9f2969e2b49e19c9575ec081608a9}`** |
+| Result | **Flag retrieved: `HSM{**********************}`** |
 
 > Credentials, access key IDs, secrets, and session tokens are redacted throughout this report. The lab flag is included because it is the requested objective.
 
@@ -492,7 +492,7 @@ aws secretsmanager get-secret-value \
 `SecretString` (`recon/20_flag_value.txt`):
 
 ```text
-HSM{44c9f2969e2b49e19c9575ec081608a9}
+HSM{***********************}
 ```
 
 ---
