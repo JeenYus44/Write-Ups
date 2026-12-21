@@ -1,4 +1,4 @@
-# HSM Defense — OSCP-Style Penetration Test Report
+# HSM Defense — Penetration Test Report
 
 **Lab:** HackSmarter — HSM Defense  
 **Target:** `10.1.152.151` — `DC.hsm-defense.local` (`hsm-defense.local`)  
