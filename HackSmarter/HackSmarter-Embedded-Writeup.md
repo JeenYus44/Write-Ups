@@ -30,7 +30,7 @@ Login as tommy (no MFA) → admin-only /dashboard/report unlocked
 LFI/SSRF in report image renderer (file:// scheme) → read /home/tommy/flag.txt
         │
         ▼
-FLAG: HSM{3x********
+FLAG: HSM{3x************}
 ```
 
 ---
