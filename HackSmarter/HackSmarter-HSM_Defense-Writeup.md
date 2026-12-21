@@ -3,7 +3,7 @@
 **Lab:** HackSmarter — HSM Defense  
 **Target:** `10.1.152.151` — `DC.hsm-defense.local` (`hsm-defense.local`)  
 **Engagement date:** 21 December 2026  
-**Tester:** `matt`  
+**Tester:** `Matt Hagerman`  
 **Attack host:** `10.200.148.70` (`tun0`)  
 **Starting access:** Assumed breach — `kelly.johnson:Lordofwar` (provided in `creds.txt`)  
 **Outcome:** Full Active Directory compromise — user and root flags captured
