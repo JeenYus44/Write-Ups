@@ -10,8 +10,8 @@
 
 | Flag | Location | Value |
 |---|---|---|
-| User flag | `C:\Users\caleb.turner\Desktop\user.txt` | `FLAG{HSM_OPSEC_KEEP_IT_INTERNAL}` |
-| Root flag | `C:\Users\Administrator\Desktop\root.txt` | `FLAG[HSM_DELEGATION_OVERRIDE]` |
+| User flag | `C:\Users\caleb.turner\Desktop\user.txt` | `FLAG{HSM_*****************}` |
+| Root flag | `C:\Users\Administrator\Desktop\root.txt` | `FLAG[HSM_*****************]` |
 
 > This report contains credentials and password hashes from an isolated training lab. They are not production secrets.
 
@@ -272,7 +272,7 @@ hsmdefense\caleb.turner
 The user flag was read from `C:\Users\caleb.turner\Desktop\user.txt`:
 
 ```text
-FLAG{HSM_OPSEC_KEEP_IT_INTERNAL}
+FLAG{HSM_*****************}
 ```
 
 **Result:** User flag captured; access as `caleb.turner`, with WinRM and OU-level rights.
@@ -445,7 +445,7 @@ DC
 The root flag was read from `C:\Users\Administrator\Desktop\root.txt`:
 
 ```text
-FLAG[HSM_DELEGATION_OVERRIDE]
+FLAG[HSM_*****************]
 ```
 
 **Result:** Domain Administrator compromise and root flag capture. The domain is fully compromised; a DCSync of `krbtgt` would permit unrestricted persistence if this were a production engagement.
