@@ -4,7 +4,7 @@
 **Lab:** Messenger  
 **Domain:** `sern.local`  
 **Assessment Date:** December 19, 2026  
-**Prepared for:** Matt  
+**Prepared for:** Matt Hagerman
 **Document:** `HackSmarter-Messenger-Writeup.md`
 
 ---
